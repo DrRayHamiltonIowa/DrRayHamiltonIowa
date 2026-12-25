@@ -1,6 +1,12 @@
-## Hi there 👋
+## HEH 25th Photo Album & Journal
+
+A remarkable documentation of the WW2 25th Evacuation Hospital with on site photographs and journal entries of Major Dr. Henry Edward Hamilton, start to finish, 1942-1945. 
+
+See the photos and read the story at [HEH 25th Photo Album & Journal](https://www.25thevacuationhospitalww2.com/)
 
 <!--
+## Hi there 👋
+
 **DrRayHamiltonIowa/DrRayHamiltonIowa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
